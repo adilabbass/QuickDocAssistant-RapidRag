@@ -2,6 +2,8 @@ from fastapi import FastAPI, HTTPException
 from app.retriever import Retriever
 from app.generator import Generator
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 retriever = Retriever(data_path="data/")
